@@ -1,0 +1,70 @@
+:root {
+  color-scheme: dark;
+  --accent: #ff6267;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 1.25rem;
+  background: radial-gradient(ellipse at center, #281317, #09090b 70%);
+  color: #f4f4f5;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.skills {
+  width: min(100%, 24rem);
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid #ff626799;
+  border-radius: 1.25rem;
+  background: linear-gradient(155deg, #1d1d21, #121214);
+  box-shadow:
+    0 0 0.75rem #ff39494d,
+    0 0 2.5rem #ff394933,
+    0 1.25rem 3rem #0008,
+    inset 0 0 0.75rem #ff394919;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  color: #d4d4d8;
+  list-style-position: inside;
+}
+
+li {
+  padding: 0.55rem 0.65rem;
+  border-radius: 0.5rem;
+}
+
+li::marker {
+  color: var(--accent);
+}
+
+@media (hover: hover) {
+  li:hover {
+    background-color: #ff626719;
+    color: #fff;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  li {
+    transition: background-color 160ms ease, color 160ms ease;
+  }
+}
