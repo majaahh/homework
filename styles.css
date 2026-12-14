@@ -19,11 +19,13 @@ body {
   font: 1rem/1.6 system-ui, sans-serif;
 }
 
-.skills {
-  width: min(100%, 24rem);
-  padding: clamp(1.25rem, 5vw, 2rem);
+.card {
+  display: grid;
+  gap: 1.1rem;
+  width: min(100%, 25rem);
+  padding: clamp(1.25rem, 5vw, 1.75rem);
   border: 1px solid #ff626799;
-  border-radius: 1.25rem;
+  border-radius: 1rem;
   background: linear-gradient(155deg, #1d1d21, #121214);
   box-shadow:
     0 0 0.75rem #ff39494d,
@@ -33,38 +35,43 @@ body {
   overflow-wrap: anywhere;
 }
 
-h1 {
-  margin: 0 0 1rem;
-  font-size: 1.75rem;
+.card-title {
+  margin: 0;
+  color: var(--accent);
+  font-size: clamp(1.5rem, 6vw, 1.9rem);
   line-height: 1.2;
   letter-spacing: -0.035em;
 }
 
-ul {
-  margin: 0;
-  padding: 0;
+.skills {
+  margin: 0.4rem 0 0;
   color: #d4d4d8;
-  list-style-position: inside;
+  font-size: 0.875rem;
 }
 
-li {
-  padding: 0.55rem 0.65rem;
-  border-radius: 0.5rem;
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #ff626733;
+  font-size: 0.875rem;
+  font-style: normal;
 }
 
-li::marker {
+.contact a {
+  color: inherit;
+  text-decoration-color: #ff626780;
+  text-underline-offset: 0.2em;
+}
+
+.contact a:hover,
+.contact a:focus-visible {
   color: var(--accent);
 }
 
-@media (hover: hover) {
-  li:hover {
-    background-color: #ff626719;
-    color: #fff;
-  }
-}
-
 @media (prefers-reduced-motion: no-preference) {
-  li {
-    transition: background-color 160ms ease, color 160ms ease;
+  .contact a {
+    transition: color 160ms ease;
   }
 }
